@@ -7,3 +7,5 @@ matplotlib
 tensorflow==2.10
 tensorflow-hub
 xgboost
+lightgbm
+catboost
